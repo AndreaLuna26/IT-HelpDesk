@@ -11,7 +11,7 @@ public class HelpDesk {
     static final Path WEB = Path.of("src/main/resources/web");
     static final Map<String, Ticket> tickets = new LinkedHashMap<>();
     static final Set<String> priorities = Set.of("Baja", "Media", "Alta");
-    static final Set<String> statuses = Set.of("Abierta", "En curso", "Resuelta");
+    static final Set<String> statuses = Set.of("Iniciando", "En proceso", "Finalizado");
     public static void main(String[] args) throws IOException {
         load();
         HttpServer server = HttpServer.create(new InetSocketAddress("127.0.0.1", 8080), 0);
