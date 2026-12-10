@@ -362,4 +362,4 @@ static void web(HttpExchange x) throws IOException
 
 Se encarga de servir los archivos necesarios para mostrar la interfaz web en el navegador.
 
-Solo permite pet
+Documento actualizado 
